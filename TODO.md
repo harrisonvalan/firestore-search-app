@@ -1,0 +1,7 @@
+- [x] Initialize Git repository
+- [ ] Add all files to Git
+- [ ] Commit the changes
+- [ ] Check if GitHub CLI is installed
+- [ ] Install GitHub CLI if not present
+- [ ] Create new GitHub repository named 'e8'
+- [ ] Push the code to the repository

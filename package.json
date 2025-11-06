@@ -1,0 +1,16 @@
+{
+  "name": "searching-information-in-google-firestore-database",
+  "version": "1.0.0",
+  "description": "",
+  "main": "add_data.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "firebase-admin": "^13.5.0"
+  }
+}

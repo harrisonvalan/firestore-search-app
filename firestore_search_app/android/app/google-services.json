@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "58694491663",
+    "project_id": "exp7-43153",
+    "storage_bucket": "exp7-43153.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:58694491663:android:33fd7c18feaaa9086c8d7a",
+        "android_client_info": {
+          "package_name": "com.example.firestore_search_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJvH-m4N6C27s0B3ZHr6kjgP1NwwD_THo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
